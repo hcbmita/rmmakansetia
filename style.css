@@ -386,3 +386,94 @@ footer {
   }
 }
 
+/* === RESPONSIVE FIX UNTUK SEMUA HALAMAN === */
+
+/* Untuk layar kecil (HP, max 768px) */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+  }
+
+  nav {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  nav a {
+    display: block;
+    padding: 8px 0;
+    text-align: left;
+    margin: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  /* HERO SECTION */
+  .hero {
+    flex-direction: column;
+    padding: 30px 20px;
+    height: auto;
+    text-align: center;
+  }
+
+  .hero-left, .hero-right {
+    width: 100%;
+  }
+
+  .big-circle {
+    width: 90%;
+    height: auto;
+  }
+
+  .small-circle {
+    display: none;
+  }
+
+  .hero-right h1 {
+    font-size: 2rem;
+  }
+
+  .hero-right p {
+    font-size: 1rem;
+  }
+
+  .btn {
+    padding: 10px 20px;
+  }
+
+  /* MENU SECTION */
+  .menu-list {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .menu-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  /* FOOTER */
+  footer {
+    font-size: 0.9rem;
+    padding: 15px 5px;
+  }
+
+  /* FLOATING CONTACT */
+  .floating-contact {
+    width: 200px;
+    bottom: 15px;
+    right: 15px;
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+
+  .floating-contact h3 {
+    font-size: 14px;
+  }
+}
+
+
